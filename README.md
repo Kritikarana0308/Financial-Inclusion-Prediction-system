@@ -118,7 +118,7 @@ Repository	Kritikarana0308/Financial-Inclusion-Prediction-system
 Branch	main
 File	app.py
 
-Click Deploy
+Click Deploy (deployment link : https://financial-inclusion-prediction-system.streamlit.app/)
 
 Streamlit auto-installs packages using requirements.txt
 
